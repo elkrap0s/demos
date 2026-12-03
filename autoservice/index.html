@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ось — автосервис в Ленинском районе Новосибирска</title>
+<meta name="description" content="ТО, ремонт двигателя и ходовой, тормоза, шиномонтаж. Смета с фото деталей до начала работ, гарантия 12 месяцев. Калькулятор стоимости и запись онлайн.">
+<meta name="theme-color" content="#0e1012">
+<meta name="consent-version" content="2026-12-03">
+<!-- демо: заявки никуда не уходят. На сайте клиента: <meta name="lead-endpoint" content="lead/lead.php"> -->
+<meta name="ym" content="demo">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ось — автосервис в Новосибирске">
+<meta property="og:description" content="Смета с фото до начала работ. Гарантия 12 месяцев. Запись на ТО онлайн.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="../_shared/fx.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../_shared/kit/kit.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"><span class="cursor__label">Листайте</span></span></div>
+<div class="hover-img" aria-hidden="true"><img alt=""></div>
+
+<header class="header" id="header">
+  <a class="logo" href="#top" aria-label="Ось — на главную">
+    <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="13"/><circle cx="18" cy="18" r="4.5"/><path d="M18 5v8.5M18 22.5V31M5 18h8.5M22.5 18H31"/></svg>
+    <span>ОСЬ</span>
+  </a>
+  <nav class="nav" aria-label="Основное меню">
+    <a href="#services">Услуги</a>
+    <a href="#calc">Калькулятор</a>
+    <a href="#to">Запись на ТО</a>
+    <a href="#how">Как работаем</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+  <a class="header__phone" href="tel:+73830000000">+7 383 000-00-00</a>
+  <a class="btn btn--accent btn--sm header__btn" href="#to">Записаться на ТО</a>
+  <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Меню сайта">
+    <a href="#services">Услуги</a>
+    <a href="#calc">Калькулятор</a>
+    <a href="#to">Запись на ТО</a>
+    <a href="#how">Как работаем</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+  <a class="menu__phone" href="tel:+73830000000">+7 383 000-00-00</a>
+</div>
+
+<main id="top">
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero__media" data-hero-media>
+      <picture><source media="(max-width: 700px)" srcset="img/hero-m.jpg"><img src="img/hero.jpg" alt="Красный автомобиль с открытым капотом на подъёмнике в боксе" width="1920" height="1200" fetchpriority="high"></picture>
+    </div>
+    <div class="hero__grid container">
+      <div class="hero__text">
+        <p class="tag" data-hero-fade><span class="led"></span>Автосервис · Ленинский район, Новосибирск</p>
+        <h1 class="hero__title" data-split>Ремонт <span class="accent">без сюрпризов</span> в смете</h1>
+        <p class="hero__lead" data-hero-fade>Прежде чем менять деталь, присылаем её фото и цену в WhatsApp. Ничего не делаем без вашего «да». Гарантия на работы — 12 месяцев.</p>
+        <div class="hero__cta" data-hero-fade>
+          <a class="btn btn--accent" href="#calc">Рассчитать стоимость <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+          <a class="btn btn--line" href="#to">Записаться на ТО</a>
+        </div>
+      </div>
+      <aside class="status" data-hero-fade aria-label="Загрузка сервиса">
+        <p class="status__head"><span class="led"></span>Сейчас в сервисе</p>
+        <dl>
+          <div><dt>Ближайшее окно</dt><dd class="mono" id="slot-now">завтра, 10:00</dd></div>
+          <div><dt>Свободно боксов</dt><dd class="mono">2 <small>из 6</small></dd></div>
+          <div><dt>Диагностика</dt><dd class="mono">от 40 мин</dd></div>
+        </dl>
+        <div class="status__bar"><span style="width:66%"></span></div>
+        <p class="status__note">Загрузка на сегодня — 66%</p>
+      </aside>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" data-speed="30">
+      <span>Toyota</span><i>/</i><span>Kia</span><i>/</i><span>Hyundai</span><i>/</i><span>Volkswagen</span><i>/</i><span>Škoda</span><i>/</i><span>Renault</span><i>/</i><span>Lada</span><i>/</i><span>Nissan</span><i>/</i><span>Mitsubishi</span><i>/</i>
+      <span>Toyota</span><i>/</i><span>Kia</span><i>/</i><span>Hyundai</span><i>/</i><span>Volkswagen</span><i>/</i><span>Škoda</span><i>/</i><span>Renault</span><i>/</i><span>Lada</span><i>/</i><span>Nissan</span><i>/</i><span>Mitsubishi</span><i>/</i>
+    </div>
+  </div>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="head">
+        <p class="kicker">01 / Услуги</p>
+        <h2 class="h2" data-reveal="up">Что <span class="accent">ремонтируем</span></h2>
+        <p class="head__note">Легковые машины и кроссоверы до 3,5 тонн. Не берёмся за кузовной ремонт и покраску — честно отправим к тем, кто делает это хорошо.</p>
+      </div>
+      <div class="svc-grid" data-reveal="stagger">
+        <article class="svc" data-img="img/s-oil.jpg"><span class="svc__n mono">01</span><h3>ТО и замена масла</h3><p>Масло, фильтры, жидкости по регламенту производителя.</p><b class="mono">от 900 ₽</b></article>
+        <article class="svc" data-img="img/s-diag.jpg"><span class="svc__n mono">02</span><h3>Компьютерная диагностика</h3><p>Считываем ошибки, смотрим живые параметры двигателя.</p><b class="mono">от 1 200 ₽</b></article>
+        <article class="svc" data-img="img/s-engine.jpg"><span class="svc__n mono">03</span><h3>Двигатель</h3><p>ГРМ, прокладки, свечи, катушки, течи масла и антифриза.</p><b class="mono">от 2 500 ₽</b></article>
+        <article class="svc" data-img="img/s-chassis.jpg"><span class="svc__n mono">04</span><h3>Подвеска и ходовая</h3><p>Стуки, люфты, амортизаторы, рычаги, сайлентблоки.</p><b class="mono">от 1 500 ₽</b></article>
+        <article class="svc" data-img="img/s-brakes.jpg"><span class="svc__n mono">05</span><h3>Тормоза</h3><p>Колодки, диски, суппорты, замена тормозной жидкости.</p><b class="mono">от 1 400 ₽</b></article>
+        <article class="svc" data-img="img/s-tires.jpg"><span class="svc__n mono">06</span><h3>Шиномонтаж и развал</h3><p>Сезонная смена, балансировка, 3D-развал-схождение.</p><b class="mono">от 1 900 ₽</b></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CALCULATOR ===== -->
+  <section class="calc section" id="calc">
+    <div class="container">
+      <div class="head">
+        <p class="kicker">02 / Калькулятор</p>
+        <h2 class="h2" data-reveal="up">Сколько <span class="accent">будет стоить</span></h2>
+        <p class="head__note">Стоимость работ без запчастей. Точную цену назовём после осмотра — и пришлём до того, как начнём.</p>
+      </div>
+      <div class="calc__grid">
+        <div class="calc__left">
+          <p class="label">Класс автомобиля</p>
+          <div class="seg" id="car-class" role="radiogroup" aria-label="Класс автомобиля">
+            <button type="button" class="seg__b is-on" role="radio" aria-checked="true" data-k="1">Малый<small>Solaris, Rio</small></button>
+            <button type="button" class="seg__b" role="radio" aria-checked="false" data-k="1.15">Седан<small>Camry, Octavia</small></button>
+            <button type="button" class="seg__b" role="radio" aria-checked="false" data-k="1.3">Кроссовер<small>RAV4, Tucson</small></button>
+            <button type="button" class="seg__b" role="radio" aria-checked="false" data-k="1.5">Внедорожник<small>Prado, Pajero</small></button>
+          </div>
+          <p class="label">Работы</p>
+          <div class="jobs" id="jobs">
+            <label class="job"><input type="checkbox" value="900" data-h="0.5" checked><span class="job__box"></span><span class="job__name">Замена масла и фильтра</span><span class="job__p mono">900 ₽</span></label>
+            <label class="job"><input type="checkbox" value="1200" data-h="0.5"><span class="job__box"></span><span class="job__name">Компьютерная диагностика</span><span class="job__p mono">1 200 ₽</span></label>
+            <label class="job"><input type="checkbox" value="1400" data-h="1"><span class="job__box"></span><span class="job__name">Тормозные колодки, одна ось</span><span class="job__p mono">1 400 ₽</span></label>
+            <label class="job"><input type="checkbox" value="2200" data-h="1.5"><span class="job__box"></span><span class="job__name">Тормозные диски, одна ось</span><span class="job__p mono">2 200 ₽</span></label>
+            <label class="job"><input type="checkbox" value="3200" data-h="2"><span class="job__box"></span><span class="job__name">Амортизаторы, пара</span><span class="job__p mono">3 200 ₽</span></label>
+            <label class="job"><input type="checkbox" value="1900" data-h="1"><span class="job__box"></span><span class="job__name">Развал-схождение 3D</span><span class="job__p mono">1 900 ₽</span></label>
+            <label class="job"><input type="checkbox" value="6500" data-h="3.5"><span class="job__box"></span><span class="job__name">Замена ремня ГРМ с роликами</span><span class="job__p mono">6 500 ₽</span></label>
+            <label class="job"><input type="checkbox" value="2400" data-h="1"><span class="job__box"></span><span class="job__name">Шиномонтаж, 4 колеса</span><span class="job__p mono">2 400 ₽</span></label>
+          </div>
+        </div>
+        <aside class="calc__res">
+          <p class="label">Итого за работы</p>
+          <p class="calc__total mono"><span id="c-total">900</span> ₽</p>
+          <div class="calc__meta">
+            <div><span>Время в боксе</span><b class="mono" id="c-hours">0,5 ч</b></div>
+            <div><span>Работ выбрано</span><b class="mono" id="c-count">1</b></div>
+          </div>
+          <p class="label">Запчасти</p>
+          <div class="seg seg--2" id="parts">
+            <button type="button" class="seg__b is-on" data-v="our">Подберём мы</button>
+            <button type="button" class="seg__b" data-v="own">Привезу свои</button>
+          </div>
+          <p class="calc__note" id="c-note">Подберём оригинал и проверенный аналог — пришлём обе цены, выберете сами.</p>
+          <a class="btn btn--accent btn--block" href="#to" id="c-book">Записаться с этим расчётом</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TO BOOKING ===== -->
+  <section class="to section" id="to">
+    <div class="container to__grid">
+      <div>
+        <p class="kicker">03 / Запись на ТО</p>
+        <h2 class="h2" data-reveal="up">ТО <span class="accent">по пробегу</span></h2>
+        <p class="to__lead">Двигайте ползунок — покажем, что по регламенту входит в обслуживание на этом пробеге.</p>
+        <form class="tof" id="tof" data-lead-name="Запись на ТО" novalidate>
+          <div class="tof__row">
+            <label class="fld"><span>Марка</span>
+              <select name="brand"><option>Toyota</option><option>Kia</option><option>Hyundai</option><option>Volkswagen</option><option>Škoda</option><option>Renault</option><option>Lada</option><option>Другая</option></select>
+            </label>
+            <label class="fld"><span>Год выпуска</span><input name="year" type="text" inputmode="numeric" maxlength="4" placeholder="2019"></label>
+          </div>
+          <div class="mileage">
+            <div class="mileage__top"><span>Пробег</span><b class="mono"><span id="km">45 000</span> км</b></div>
+            <input type="range" id="range" min="15000" max="150000" step="15000" value="45000" aria-label="Пробег, км">
+            <div class="mileage__ticks mono" aria-hidden="true"><span>15к</span><span>60к</span><span>105к</span><span>150к</span></div>
+          </div>
+          <div class="tof__row">
+            <label class="fld"><span>Имя</span><input name="name" type="text" autocomplete="name" required></label>
+            <label class="fld"><span>Телефон</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required></label>
+          </div>
+          <label class="fld"><span>Когда удобно</span>
+            <select name="when" id="when"></select>
+          </label>
+          <label class="consent"><input type="checkbox" name="consent" value="1"><span class="consent__box" aria-hidden="true"></span><span>Даю <a href="consent.html" target="_blank">согласие на обработку персональных данных</a></span></label>
+          <button class="btn btn--accent btn--block" type="submit">Записаться на ТО</button>
+          <p class="tof__err" role="alert" hidden></p>
+          <p class="tof__note">Данные хранятся на сервере в России и не передаются третьим лицам. Подробнее — в <a href="privacy.html">политике конфиденциальности</a>.</p>
+        </form>
+      </div>
+      <aside class="checklist">
+        <div class="checklist__head">
+          <p class="label">Регламент на <span class="mono" id="km2">45 000</span> км</p>
+          <p class="checklist__price mono">≈ <span id="to-price">5 800</span> ₽</p>
+        </div>
+        <ul id="to-list"></ul>
+        <p class="checklist__note">Работы и расходники. Если найдём что-то ещё — сначала фото и цена, потом решение за вами.</p>
+      </aside>
+    </div>
+    <div class="done" id="done" hidden>
+      <div class="done__box" role="dialog" aria-modal="true" aria-labelledby="done-h">
+        <p class="done__ok mono">OK</p>
+        <h3 id="done-h">Записали на ТО</h3>
+        <p class="done__when"></p>
+        <p class="done__note">Это демо-сайт. На рабочем сайте заявка сохраняется на сервере в России, мастер-приёмщик получает уведомление и перезванивает за 15 минут.</p>
+        <button class="btn btn--accent" type="button" data-close>Понятно</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW ===== -->
+  <section class="how section" id="how">
+    <div class="container how__grid">
+      <figure class="how__img" data-reveal="img"><img src="img/inspect.jpg" alt="Мастер в серой форме осматривает двигатель под капотом" width="1000" height="1250" loading="lazy"></figure>
+      <div>
+        <p class="kicker">04 / Как работаем</p>
+        <h2 class="h2" data-reveal="up">Вы знаете <span class="accent">всё заранее</span></h2>
+        <ol class="flow" data-reveal="stagger">
+          <li><span class="mono">01</span><div><h3>Приёмка при вас</h3><p>Осматриваем машину вместе, фиксируем пробег и состояние в акте.</p></div></li>
+          <li><span class="mono">02</span><div><h3>Смета с фото</h3><p>Присылаем в WhatsApp снимки изношенных деталей и цену каждой работы.</p></div></li>
+          <li><span class="mono">03</span><div><h3>Ремонт после «да»</h3><p>Делаем только согласованное. Нашли ещё что-то — снова спрашиваем.</p></div></li>
+          <li><span class="mono">04</span><div><h3>Старые детали — вам</h3><p>Отдаём заменённые запчасти в пакете, чтобы вы видели, за что платили.</p></div></li>
+        </ol>
+        <div class="warranty" data-reveal="up"><b class="mono" data-count="12">12</b><span>месяцев гарантии на работы<br>и на запчасти, купленные у нас</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery" id="gallery" data-hscroll>
+    <div class="hs-pin">
+      <div class="container gal__head">
+        <div>
+          <p class="kicker">05 / Сервис</p>
+          <h2 class="h2">Шесть <span class="accent">боксов</span></h2>
+        </div>
+        <p class="gal__count mono"><span class="hs-current">01</span> / 08</p>
+      </div>
+      <div class="hs-track" data-cursor="Листайте">
+        <figure class="gi"><img src="img/g-bright.jpg" alt="Светлый цех с машинами на подъёмниках" width="1200" height="900" loading="lazy"></figure>
+        <figure class="gi"><img src="img/g-mech.jpg" alt="Мастер работает под капотом" width="1200" height="900" loading="lazy"></figure>
+        <figure class="gi"><img src="img/g-under.jpg" alt="Мастер осматривает двигатель с фонарём" width="1200" height="900" loading="lazy"></figure>
+        <figure class="gi"><img src="img/g-shop.jpg" alt="Машины в ремонтной зоне" width="1200" height="900" loading="lazy"></figure>
+        <figure class="gi"><img src="img/g-hands.jpg" alt="Руки механика с ключом у двигателя" width="1200" height="900" loading="lazy"></figure>
+        <figure class="gi"><img src="img/g-disc.jpg" alt="Тормозной диск и суппорт крупным планом" width="1200" height="900" loading="lazy"></figure>
+        <figure class="gi"><img src="img/g-tools.jpg" alt="Набор гаечных ключей" width="1200" height="900" loading="lazy"></figure>
+        <figure class="gi"><img src="img/g-hall.jpg" alt="Ряд боксов в большом цехе" width="1200" height="900" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTS ===== -->
+  <section class="contacts section" id="contacts">
+    <div class="container contacts__grid">
+      <div>
+        <p class="kicker">06 / Контакты</p>
+        <h2 class="h2" data-reveal="up">Ленинский <span class="accent">район</span></h2>
+        <dl class="clist">
+          <div><dt>Пн–Сб</dt><dd class="mono">9:00–21:00</dd></div>
+          <div><dt>Вс</dt><dd class="mono">10:00–18:00</dd></div>
+          <div><dt>Телефон</dt><dd class="mono"><a href="tel:+73830000000">+7 383 000-00-00</a></dd></div>
+          <div><dt>Ожидание</dt><dd>Зона с кофе и Wi-Fi, видно бокс через стекло</dd></div>
+        </dl>
+        <a class="btn btn--line" href="https://yandex.ru/maps/?text=%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA" target="_blank" rel="noopener">Открыть в Яндекс Картах</a>
+      </div>
+      <div class="map"><iframe title="Карта: Ленинский район, Новосибирск" loading="lazy" src="https://yandex.ru/map-widget/v1/?ll=82.8650%2C54.9890&amp;z=13&amp;pt=82.8650%2C54.9890%2Cpm2rdm"></iframe></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p class="footer__big" aria-hidden="true">ОСЬ</p>
+    <div class="footer__row">
+      <span>© 2026 Ось, автосервис</span>
+      <a href="privacy.html">Политика конфиденциальности</a>
+      <a href="consent.html">Согласие на обработку ПД</a>
+      <button type="button" class="legal-btn" data-cookie-settings>Настройки cookie</button>
+      <a href="credits.html">Фото: Unsplash</a>
+      <span class="footer__demo">Демо-сайт студии «Лампа». Сервис, цены и загрузка вымышлены. Названия марок принадлежат их владельцам.</span>
+      <p class="legal-req">ООО «Ось» · ИНН 0000000000 · ОГРН 0000000000000 · г. Новосибирск, ул. Примерная, 1. Цены на сайте носят справочный характер и не являются публичной офертой (ст. 437 ГК РФ).</p>
+    </div>
+  </div>
+</footer>
+
+<a class="mobile-cta btn btn--accent" href="#to">Записаться на ТО</a>
+
+<script src="../_shared/vendor/gsap.min.js"></script>
+<script src="../_shared/vendor/ScrollTrigger.min.js"></script>
+<script src="../_shared/fx.js"></script>
+<script src="../_shared/kit/lead.js"></script>
+<script src="../_shared/kit/cookies.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

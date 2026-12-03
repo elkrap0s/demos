@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Сергей Ладыгин — реставрация и перетяжка мебели в Ярославле</title>
+<meta name="description" content="Реставрирую стулья, кресла, комоды и столы. Перетяжка, ремонт каркаса, восстановление лака. Пришлите фото — оценю за час. Ярославль, Кировский район.">
+<meta name="theme-color" content="#e9dfcd">
+<meta name="consent-version" content="2026-12-03">
+<!-- демо: заявки никуда не уходят. На сайте клиента: <meta name="lead-endpoint" content="lead/lead.php"> -->
+<meta name="ym" content="demo">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Сергей Ладыгин — реставрация мебели в Ярославле">
+<meta property="og:description" content="Пришлите фото — оценю за час. Забираю и привожу мебель сам.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="../_shared/fx.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../_shared/kit/kit.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"><span class="cursor__label">Тяните</span></span></div>
+
+<!-- линейка = прогресс страницы -->
+<div class="ruler" aria-hidden="true"><div class="ruler__ticks"></div><span class="ruler__mark"><b id="cm">0</b> см</span></div>
+
+<header class="header" id="header">
+  <a class="logo" href="#top" aria-label="Сергей Ладыгин — на главную">Ладыгин<small>реставрация мебели</small></a>
+  <nav class="nav" aria-label="Основное меню">
+    <a href="#works">Работы</a>
+    <a href="#process">Как работаю</a>
+    <a href="#prices">Цены</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+  <a class="btn btn--amber btn--sm header__btn" href="#contact">Прислать фото</a>
+  <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Меню сайта">
+    <a href="#works">Работы</a>
+    <a href="#process">Как работаю</a>
+    <a href="#prices">Цены</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#contact">Прислать фото</a>
+  </nav>
+  <p class="menu__note">Вт–Сб, 10:00–19:00 · <a href="tel:+74852000000">+7 4852 00-00-00</a></p>
+</div>
+
+<main id="top">
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero__text">
+      <p class="hero__kicker" data-hero-fade>Частный мастер · Ярославль · 34 года у верстака</p>
+      <h1 class="hero__title" data-split>Сергей <span class="hero__last">Ладыгин</span></h1>
+      <p class="hero__lead" data-hero-fade>Возвращаю к жизни стулья, кресла и комоды, которые жалко выбросить. Сам забираю, сам привожу, сам отвечаю за результат.</p>
+      <div class="hero__cta" data-hero-fade>
+        <a class="btn btn--amber" href="#contact">Прислать фото на оценку <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+        <a class="link" href="#works">Смотреть работы</a>
+      </div>
+    </div>
+    <figure class="hero__img" data-hero-media>
+      <picture><source media="(max-width: 760px)" srcset="img/hero-m.jpg"><img src="img/hero.jpg" alt="Мастер вырезает узор на деревянной заготовке в мастерской" width="1800" height="1200" fetchpriority="high"></picture>
+      <figcaption class="note note--hero" data-hero-fade>
+        <svg viewBox="0 0 120 60" aria-hidden="true"><path d="M4 50 C 30 10, 70 6, 112 18 M112 18 l-12 -8 M112 18 l-10 10"/></svg>
+        это я, работаю над заказом
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- ===== ОДНО КРЕСЛО ===== -->
+  <section class="split section" id="split">
+    <div class="container split__grid">
+      <div class="split__text">
+        <p class="kicker">Что я делаю</p>
+        <h2 class="h2" data-reveal="up">Один стул — <em>два века</em></h2>
+        <p class="split__lead">Слева — как стул приехал ко мне: протёртый бархат, расшатанные ножки, лак в трещинах. Справа — та же половина после работы. Я специально оставил так, чтобы было видно разницу.</p>
+        <ul class="split__list" data-reveal="stagger">
+          <li><b>Перетяжка</b> мягкой мебели любой сложности</li>
+          <li><b>Ремонт каркаса</b>: склейка, новые шипы, укрепление</li>
+          <li><b>Восстановление покрытия</b>: шлифовка, морилка, лак, воск</li>
+          <li><b>Резьба</b>: допиливаю утраченные детали вручную</li>
+        </ul>
+      </div>
+      <figure class="split__fig">
+        <div class="split__img" data-reveal="img"><img src="img/split.jpg" alt="Стул, наполовину старый с красной обивкой, наполовину отреставрированный со светлой тканью" width="1000" height="1250" loading="lazy"></div>
+        <figcaption class="note note--l" data-pin="0">было: бархат 70-х,<br>шатается</figcaption>
+        <figcaption class="note note--r" data-pin="1">стало: светлая рама,<br>новая обивка</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== РАБОТЫ: тянуть мышью ===== -->
+  <section class="works section" id="works">
+    <div class="container head">
+      <div>
+        <p class="kicker">Работы</p>
+        <h2 class="h2" data-reveal="up">Из последних <em>заказов</em></h2>
+      </div>
+      <div class="works__nav">
+        <p class="head__note">Тяните ленту мышью или пальцем. Подписи — со слов хозяев.</p>
+        <div class="arrows">
+          <button class="arrow" type="button" data-dir="-1" aria-label="Назад"><svg viewBox="0 0 20 20"><path d="M16 10H4M9 5l-5 5 5 5"/></svg></button>
+          <button class="arrow" type="button" data-dir="1" aria-label="Вперёд"><svg viewBox="0 0 20 20"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <div class="drag" id="drag" data-cursor="Тяните" tabindex="0" aria-label="Лента работ, листается стрелками">
+      <div class="drag__track" id="track">
+        <article class="card"><div class="card__img"><img src="img/w-wing.jpg" alt="Красное кресло с высокой спинкой после перетяжки" width="800" height="1000" loading="lazy" draggable="false"></div><p class="card__hand">кресло деда, наконец не скрипит</p><p class="card__meta">Кресло «ушастое» · перетяжка, каркас · 3 недели</p></article>
+        <article class="card"><div class="card__img"><img src="img/w-dresser.jpg" alt="Резной комод из тёмного дерева с латунными ручками" width="800" height="1000" loading="lazy" draggable="false"></div><p class="card__hand">комод 1950-х из Рыбинска</p><p class="card__meta">Комод · лак, резьба, фурнитура · 5 недель</p></article>
+        <article class="card"><div class="card__img"><img src="img/w-arm.jpg" alt="Горчичное кресло с каретной стяжкой" width="800" height="1000" loading="lazy" draggable="false"></div><p class="card__hand">хотели выбросить. не дали</p><p class="card__meta">Кресло · новая стяжка, поролон · 2 недели</p></article>
+        <article class="card"><div class="card__img"><img src="img/w-rock.jpg" alt="Деревянное кресло-качалка с кожаным сиденьем" width="800" height="1000" loading="lazy" draggable="false"></div><p class="card__hand">качалка для дачи</p><p class="card__meta">Кресло-качалка · полозья, кожа · 3 недели</p></article>
+        <article class="card"><div class="card__img"><img src="img/w-blue.jpg" alt="Кресла с синей обивкой в цветочный узор и резными подлокотниками" width="800" height="1000" loading="lazy" draggable="false"></div><p class="card__hand">гарнитур, 4 кресла сразу</p><p class="card__meta">Гарнитур · перетяжка гобеленом · 6 недель</p></article>
+        <article class="card"><div class="card__img"><img src="img/w-chest.jpg" alt="Высокий комод из ореха с пятью ящиками" width="800" height="1000" loading="lazy" draggable="false"></div><p class="card__hand">ящики теперь не заедают</p><p class="card__meta">Комод · направляющие, масло · 2 недели</p></article>
+        <article class="card"><div class="card__img"><img src="img/w-windsor.jpg" alt="Старый деревянный стул с точёной спинкой" width="800" height="1000" loading="lazy" draggable="false"></div><p class="card__hand">венский, 1960-е</p><p class="card__meta">Стул · склейка, тонировка · 10 дней</p></article>
+        <article class="card"><div class="card__img"><img src="img/w-pair.jpg" alt="Два гнутых стула с розовыми сиденьями на траве" width="800" height="1000" loading="lazy" draggable="false"></div><p class="card__hand">а это «до». ждут очереди</p><p class="card__meta">Пара стульев · в работе</p></article>
+      </div>
+    </div>
+    <div class="container"><div class="drag__bar" aria-hidden="true"><span id="dragbar"></span></div></div>
+  </section>
+
+  <!-- ===== ПРОЦЕСС ===== -->
+  <section class="process section" id="process">
+    <div class="container">
+      <div class="head head--light">
+        <div>
+          <p class="kicker">Как работаю</p>
+          <h2 class="h2" data-reveal="up">Четыре шага <em>от фото до дома</em></h2>
+        </div>
+        <p class="head__note">Без предоплаты за оценку. Деньги — частями: за материалы и после работы.</p>
+      </div>
+      <div class="proc">
+        <div class="proc__steps">
+          <article class="step is-on" data-step="0"><span class="step__n">01</span><h3>Смотрю фото и называю цену</h3><p>Пришлите 2–3 снимка в WhatsApp или Telegram. В течение часа отвечу, что можно сделать и во сколько обойдётся. Цена после осмотра не растёт больше чем на 10%.</p><p class="step__hand">обычно отвечаю быстрее</p></article>
+          <article class="step" data-step="1"><span class="step__n">02</span><h3>Забираю и разбираю</h3><p>Приезжаю сам, по Ярославлю бесплатно при заказе от 15 000 ₽. В мастерской снимаю старую обивку и лак, шлифую до чистого дерева.</p><p class="step__hand">гвозди 50-х бережно сохраняю</p></article>
+          <article class="step" data-step="2"><span class="step__n">03</span><h3>Чиню то, что не видно</h3><p>Переклеиваю шипы, меняю пружины и ремни, восстанавливаю резьбу. Это половина работы, и от неё зависит, сколько мебель ещё простоит.</p><p class="step__hand">клей — костный, как раньше</p></article>
+          <article class="step" data-step="3"><span class="step__n">04</span><h3>Покрываю, обтягиваю, привожу</h3><p>Морилка, лак или воск в 3–4 слоя, новая ткань из образцов, которые вы выбрали. Привожу и ставлю на место. Гарантия на работу — 2 года.</p><p class="step__hand">ткань выбираем вместе</p></article>
+        </div>
+        <div class="proc__media" aria-hidden="true">
+          <div class="proc__frame">
+            <img src="img/p1.jpg" alt="" width="1000" height="1250" decoding="async" class="is-on">
+            <img src="img/p2.jpg" alt="" width="1000" height="1250" decoding="async">
+            <img src="img/p3.jpg" alt="" width="1000" height="1250" decoding="async">
+            <img src="img/p4.jpg" alt="" width="1000" height="1250" decoding="async">
+          </div>
+          <p class="proc__count"><b id="pnum">01</b> / 04</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ЦЕНЫ: калькулятор ===== -->
+  <section class="prices section" id="prices">
+    <div class="container">
+      <div class="head">
+        <div>
+          <p class="kicker">Цены</p>
+          <h2 class="h2" data-reveal="up">Сколько <em>это стоит</em></h2>
+        </div>
+        <p class="head__note">Ориентир по прошлым заказам. Точную цену назову по фото — бесплатно.</p>
+      </div>
+      <div class="calc">
+        <div class="calc__form">
+          <fieldset class="calc__group">
+            <legend>Что чиним</legend>
+            <div class="pills" id="item">
+              <button type="button" class="pill is-on" data-k="chair">Стул</button>
+              <button type="button" class="pill" data-k="arm">Кресло</button>
+              <button type="button" class="pill" data-k="sofa">Диван</button>
+              <button type="button" class="pill" data-k="dresser">Комод</button>
+              <button type="button" class="pill" data-k="table">Стол</button>
+              <button type="button" class="pill" data-k="ward">Шкаф, буфет</button>
+            </div>
+          </fieldset>
+          <fieldset class="calc__group">
+            <legend>Что сделать</legend>
+            <div class="checks" id="works-list"></div>
+          </fieldset>
+          <fieldset class="calc__group">
+            <legend>Сколько предметов</legend>
+            <div class="qty"><button type="button" id="qminus" aria-label="Меньше">−</button><output id="qty">1</output><button type="button" id="qplus" aria-label="Больше">+</button></div>
+          </fieldset>
+        </div>
+        <aside class="calc__res" aria-live="polite">
+          <p class="calc__label">Примерно</p>
+          <p class="calc__sum"><span id="sum-from">0</span>–<span id="sum-to">0</span> ₽</p>
+          <dl class="calc__meta">
+            <div><dt>Срок</dt><dd id="sum-time">—</dd></div>
+            <div><dt>Доставка</dt><dd id="sum-del">—</dd></div>
+          </dl>
+          <p class="calc__hand" id="sum-note">ткань — отдельно, от 900 ₽ за метр</p>
+          <a class="btn btn--amber btn--block" href="#contact" id="calc-go">Отправить фото и уточнить</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ОТЗЫВЫ ===== -->
+  <section class="reviews section" id="reviews">
+    <div class="container">
+      <div class="head">
+        <div>
+          <p class="kicker">Отзывы</p>
+          <h2 class="h2" data-reveal="up">Пишут <em>от руки</em></h2>
+        </div>
+        <p class="head__note">Некоторые оставляют записки в ящиках комода. Переписал несколько.</p>
+      </div>
+      <div class="notes" data-reveal="stagger">
+        <figure class="paper"><blockquote>Сергей Петрович, спасибо! Мамино кресло как новое, а запах старого дерева остался. Внуки уже дерутся, кто в нём сидит.</blockquote><figcaption>Ольга, Брагино</figcaption></figure>
+        <figure class="paper"><blockquote>Отдал буфет, который все советовали выкинуть. Через месяц забрал вещь, за которую в антикварном просят втрое больше.</blockquote><figcaption>Дмитрий, Заволжский район</figcaption></figure>
+        <figure class="paper"><blockquote>Отдельное спасибо, что отговорили красить в белый. Оставили орех — и правильно.</blockquote><figcaption>Марина, центр</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== КОНТАКТ ===== -->
+  <section class="contact section" id="contact">
+    <div class="container contact__grid">
+      <div class="contact__intro">
+        <p class="kicker">Оценка по фото</p>
+        <h2 class="h2" data-reveal="up">Пришлите фото — <em>отвечу за час</em></h2>
+        <p>Сфотографируйте мебель целиком и места, которые беспокоят: сколы, трещины, протёртую ткань. Если удобнее — приходите в мастерскую, покажу образцы тканей.</p>
+        <dl class="addr">
+          <div><dt>Мастерская</dt><dd>Кировский район, Ярославль</dd></div>
+          <div><dt>Часы</dt><dd>Вт–Сб, 10:00–19:00</dd></div>
+          <div><dt>Телефон</dt><dd><a href="tel:+74852000000">+7 4852 00-00-00</a></dd></div>
+        </dl>
+      </div>
+      <form class="mform" id="mform" data-lead-name="Оценка по фото" novalidate>
+        <label class="fld"><span>Что нужно сделать</span><textarea name="what" rows="3" placeholder="Например: два венских стула, шатаются, сиденья протёрлись"></textarea></label>
+        <div class="upload">
+          <input type="file" id="photos" name="photos" accept="image/*" multiple>
+          <label for="photos" class="upload__box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+            <span id="upload-t">Прикрепить фото<small>до 5 снимков</small></span>
+          </label>
+        </div>
+        <div class="fld__row">
+          <label class="fld"><span>Имя</span><input name="name" type="text" autocomplete="name" required></label>
+          <label class="fld"><span>Телефон</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required></label>
+        </div>
+        <div class="fld"><span>Куда ответить</span>
+          <div class="seg" id="via">
+            <button type="button" class="seg__b is-on">WhatsApp</button>
+            <button type="button" class="seg__b">Telegram</button>
+            <button type="button" class="seg__b">Звонок</button>
+          </div>
+        </div>
+        <label class="consent"><input type="checkbox" name="consent" value="1"><span class="consent__box" aria-hidden="true"></span><span>Даю <a href="consent.html" target="_blank">согласие на обработку персональных данных</a></span></label>
+        <button class="btn btn--amber btn--block" type="submit">Отправить на оценку</button>
+        <p class="mform__err" role="alert" hidden></p>
+        <p class="mform__note">Данные хранятся на сервере в России и не передаются третьим лицам. Подробнее — в <a href="privacy.html">политике конфиденциальности</a>.</p>
+      </form>
+    </div>
+    <div class="done" id="done" hidden>
+      <div class="done__box" role="dialog" aria-modal="true" aria-labelledby="done-h">
+        <p class="done__hand">получил, спасибо!</p>
+        <h3 id="done-h">Посмотрю и отвечу</h3>
+        <p class="done__when"></p>
+        <p class="done__note">Это демо-сайт. На рабочем сайте заявка с фото сохраняется на сервере в России, мастер получает уведомление и отвечает.</p>
+        <button class="btn btn--amber" type="button" data-close>Хорошо</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p class="footer__big" aria-hidden="true">Ладыгин</p>
+    <div class="footer__row">
+      <span>© 2026 Сергей Ладыгин, реставрация мебели</span>
+      <a href="privacy.html">Политика конфиденциальности</a>
+      <a href="consent.html">Согласие на обработку ПД</a>
+      <button type="button" class="legal-btn" data-cookie-settings>Настройки cookie</button>
+      <a href="credits.html">Фото: Unsplash</a>
+      <span class="footer__demo">Демо-сайт студии «Лампа». Мастер, работы и отзывы вымышлены.</span>
+      <p class="legal-req">Ладыгин Сергей Петрович, самозанятый (плательщик НПД) · ИНН 000000000000 · г. Ярославль, Кировский район. Цены на сайте носят справочный характер и не являются публичной офертой (ст. 437 ГК РФ).</p>
+    </div>
+  </div>
+</footer>
+
+<a class="mobile-cta btn btn--amber" href="#contact">Прислать фото на оценку</a>
+
+<script src="../_shared/vendor/gsap.min.js"></script>
+<script src="../_shared/vendor/ScrollTrigger.min.js"></script>
+<script src="../_shared/fx.js"></script>
+<script src="../_shared/kit/lead.js"></script>
+<script src="../_shared/kit/cookies.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

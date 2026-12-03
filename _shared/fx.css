@@ -1,0 +1,46 @@
+/* Механика общих эффектов (fx.js). Цвета берутся из переменных сайта:
+   --bg, --ink, --muted, --line, --accent, --accent-ink, --ease */
+:root { --ease: cubic-bezier(.22, .8, .2, 1); }
+
+/* курсор */
+.cursor { position: fixed; inset: 0 auto auto 0; z-index: 90; pointer-events: none; display: none; }
+.cursor__dot, .cursor__ring { position: fixed; left: 0; top: 0; border-radius: 50%; transform: translate(-50%, -50%); }
+.cursor__dot { width: 6px; height: 6px; background: var(--accent); }
+.cursor__ring { width: 40px; height: 40px; border: 1px solid color-mix(in srgb, var(--accent) 60%, transparent); display: grid; place-items: center; transition: width .35s var(--ease), height .35s var(--ease), background .35s, border-color .35s; }
+.cursor__label { font: 600 11px/1 var(--sans, system-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--accent-ink); opacity: 0; transition: opacity .2s; white-space: nowrap; }
+.cursor.is-link .cursor__ring { width: 64px; height: 64px; border-color: var(--accent); }
+.cursor.is-label .cursor__ring { width: 100px; height: 100px; background: var(--accent); border-color: var(--accent); }
+.cursor.is-label .cursor__label { opacity: 1; }
+@media (hover: hover) and (pointer: fine) { .cursor { display: block; } }
+
+/* фото за курсором */
+.hover-img { position: fixed; left: 0; top: 0; z-index: 40; width: 280px; aspect-ratio: 4/5; pointer-events: none; border-radius: var(--hover-r, 6px); overflow: hidden; opacity: 0; transform: translate(-50%, -50%) scale(.85); transition: opacity .3s var(--ease), transform .4s var(--ease); }
+.hover-img.is-on { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+.hover-img img { width: 100%; height: 100%; object-fit: cover; }
+@media (hover: none) { .hover-only { display: none; } }
+
+/* меню на весь экран */
+.menu { position: fixed; inset: 0; z-index: 45; display: flex; flex-direction: column; justify-content: center; padding: 100px var(--pad, 24px) 40px; background: var(--bg); clip-path: inset(0 0 100% 0); visibility: hidden; transition: clip-path .7s var(--ease), visibility .7s; }
+.menu-open .menu { clip-path: inset(0 0 0 0); visibility: visible; }
+.menu-open { overflow: hidden; }
+
+/* заголовок по буквам */
+[data-split] .word { display: inline-block; white-space: nowrap; }
+[data-split] .char { display: inline-block; will-change: transform; }
+
+/* слова, проявляющиеся при прокрутке */
+[data-reveal="words"] .w { display: inline; }
+
+/* горизонтальная лента: без анимаций и на телефоне — листается пальцем */
+.hs--native .hs-track { width: auto !important; transform: none !important; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 8px; }
+.hs--native .hs-track::-webkit-scrollbar { display: none; }
+.hs--native .hs-track > * { scroll-snap-align: start; }
+
+/* кнопка внизу экрана телефона */
+.mobile-cta { position: fixed; left: 16px; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 30; display: none !important; transform: translateY(160%); transition: transform .5s var(--ease); }
+.mobile-cta.is-on { transform: none; }
+@media (max-width: 760px) { .mobile-cta { display: inline-flex !important; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

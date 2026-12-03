@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Отвес — ремонт квартир под ключ в Перми</title>
+<meta name="description" content="Ремонт квартир под ключ с фиксированной сметой: цена в договоре не меняется. Калькулятор стоимости онлайн, бесплатный замер, гарантия 3 года.">
+<meta name="theme-color" content="#ecebe6">
+<meta name="consent-version" content="2026-12-03">
+<!-- демо: заявки никуда не уходят. На сайте клиента: <meta name="lead-endpoint" content="lead/lead.php"> -->
+<meta name="ym" content="demo">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Отвес — ремонт квартир под ключ">
+<meta property="og:description" content="Фиксированная смета, сроки в договоре, гарантия 3 года.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="../_shared/fx.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../_shared/kit/kit.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"><span class="cursor__label">Листайте</span></span></div>
+
+<header class="header" id="header">
+  <a class="logo" href="#top" aria-label="Отвес — на главную">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2v18"/><path d="M10 20h12l-6 10z"/></svg>
+    <span>Отвес</span>
+  </a>
+  <nav class="nav" aria-label="Основное меню">
+    <a href="#cases">До и после</a>
+    <a href="#calc">Смета</a>
+    <a href="#projects">Объекты</a>
+    <a href="#stages">Этапы</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+  <a class="btn btn--ink btn--sm header__btn" href="#request">Вызвать замерщика</a>
+  <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Меню сайта">
+    <a href="#cases">До и после</a>
+    <a href="#calc">Смета</a>
+    <a href="#projects">Объекты</a>
+    <a href="#stages">Этапы</a>
+    <a href="#request">Замер</a>
+  </nav>
+</div>
+
+<main id="top">
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <p class="kicker" data-hero-fade>Ремонт квартир под ключ · Пермь</p>
+        <h1 class="hero__title" data-split>Смета не&nbsp;растёт <span class="mark">после подписания</span></h1>
+        <p class="hero__lead" data-hero-fade>Считаем всё до начала работ и фиксируем цену в договоре. Если ошиблись в расчёте — доплачиваем мы, а не вы.</p>
+        <div class="hero__cta" data-hero-fade>
+          <a class="btn btn--accent" href="#calc">Рассчитать ремонт <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+          <a class="btn btn--line" href="#request">Вызвать замерщика</a>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <figure class="hero__img" data-hero-media>
+          <picture><source media="(max-width: 700px)" srcset="img/hero-m.jpg"><img src="img/hero.jpg" alt="Светлая гостиная с открытой кухней после ремонта" width="1400" height="1600" fetchpriority="high"></picture>
+        </figure>
+        <div class="ruler" aria-hidden="true"></div>
+        <dl class="hero__facts" data-hero-fade>
+          <div><dt data-count="214">214</dt><dd>квартир сдано</dd></div>
+          <div><dt>3 года</dt><dd>гарантия</dd></div>
+          <div><dt>0 ₽</dt><dd>доплат сверх сметы</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BEFORE / AFTER ===== -->
+  <section class="cases section" id="cases">
+    <div class="container">
+      <div class="head">
+        <p class="kicker">01 — До и после</p>
+        <h2 class="h2" data-reveal="up">Тяните <span class="mark">ползунок</span></h2>
+        <p class="head__note">Три объекта прошлого года. Слева — что было на приёмке, справа — что отдали хозяевам.</p>
+      </div>
+      <div class="case-tabs" role="tablist" aria-label="Объекты">
+        <button class="case-tab is-on" role="tab" aria-selected="true" data-case="0">Гостиная, 64 м²<small>капитальный · 11 недель</small></button>
+        <button class="case-tab" role="tab" aria-selected="false" data-case="1" tabindex="-1">Кухня, 12 м²<small>под ключ · 5 недель</small></button>
+        <button class="case-tab" role="tab" aria-selected="false" data-case="2" tabindex="-1">Санузел, 6 м²<small>с перепланировкой · 4 недели</small></button>
+      </div>
+      <div class="ba" id="ba" style="--pos: 50%">
+        <img class="ba__after" src="img/p1-after.jpg" alt="После ремонта" width="1400" height="900" loading="lazy">
+        <div class="ba__before"><img src="img/p1-before.jpg" alt="До ремонта" width="1400" height="900" loading="lazy"></div>
+        <span class="ba__lbl ba__lbl--l">Было</span>
+        <span class="ba__lbl ba__lbl--r">Стало</span>
+        <div class="ba__handle" aria-hidden="true"><span>◂ ▸</span></div>
+        <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Сравнить до и после">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CALCULATOR ===== -->
+  <section class="calc section" id="calc">
+    <div class="container">
+      <div class="head">
+        <p class="kicker">02 — Смета</p>
+        <h2 class="h2" data-reveal="up">Сколько стоит <span class="mark">ваш ремонт</span></h2>
+        <p class="head__note">Работы и черновые материалы. Чистовые — плитку, ламинат, сантехнику — выбираете сами или с нашим дизайнером.</p>
+      </div>
+      <div class="calc__grid">
+        <div class="calc__form">
+          <div class="cf">
+            <div class="cf__top"><span class="label">Площадь квартиры</span><b><output id="area-out">54</output> м²</b></div>
+            <input type="range" id="area" min="20" max="160" value="54" step="1" aria-label="Площадь, м²">
+            <div class="cf__ticks" aria-hidden="true"><span>20</span><span>55</span><span>90</span><span>125</span><span>160</span></div>
+          </div>
+          <div class="cf">
+            <span class="label">Тип ремонта</span>
+            <div class="types" id="types">
+              <button type="button" class="type" data-rate="5900" data-weeks="0.09" data-mat="0.35">Косметический<small>стены, полы, потолки</small><b>5 900 ₽/м²</b></button>
+              <button type="button" class="type is-on" data-rate="11500" data-weeks="0.18" data-mat="0.42">Капитальный<small>с электрикой и сантехникой</small><b>11 500 ₽/м²</b></button>
+              <button type="button" class="type" data-rate="17800" data-weeks="0.24" data-mat="0.45">По дизайн-проекту<small>сложные потолки, ниши, свет</small><b>17 800 ₽/м²</b></button>
+            </div>
+          </div>
+          <div class="cf">
+            <span class="label">Дополнительно</span>
+            <div class="opts" id="opts">
+              <label class="opt"><input type="checkbox" value="68000"><span>Санузел под ключ</span><b>68 000 ₽</b></label>
+              <label class="opt"><input type="checkbox" value="950" data-per="m2"><span>Новая проводка</span><b>950 ₽/м²</b></label>
+              <label class="opt"><input type="checkbox" value="2400" data-per="wet"><span>Тёплый пол в ванной и кухне</span><b>2 400 ₽/м²</b></label>
+              <label class="opt"><input type="checkbox" value="45000"><span>Демонтаж старого ремонта</span><b>45 000 ₽</b></label>
+              <label class="opt"><input type="checkbox" value="39000"><span>Дизайн-проект</span><b>39 000 ₽</b></label>
+              <label class="opt"><input type="checkbox" value="0" data-clean="1"><span>Уборка после ремонта</span><b>в подарок</b></label>
+            </div>
+          </div>
+        </div>
+        <aside class="calc__res">
+          <p class="label">Предварительная смета</p>
+          <p class="res__sum"><span id="sum">621 000</span> ₽</p>
+          <div class="res__bar" aria-hidden="true"><span id="bar-w"></span><span id="bar-m"></span></div>
+          <dl class="res__rows">
+            <div><dt><i class="dot dot--w"></i>Работы</dt><dd id="r-work">360 000 ₽</dd></div>
+            <div><dt><i class="dot dot--m"></i>Черновые материалы</dt><dd id="r-mat">261 000 ₽</dd></div>
+            <div><dt>Срок</dt><dd id="r-weeks">10 недель</dd></div>
+            <div><dt>Оплата</dt><dd>4 этапа, после каждого — акт</dd></div>
+          </dl>
+          <a class="btn btn--accent btn--block" href="#request" id="calc-go">Зафиксировать смету</a>
+          <p class="res__note">Точную цену назовёт замерщик на объекте — приезжает бесплатно, смета готова на следующий день.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS: horizontal ===== -->
+  <section class="projects" id="projects" data-hscroll>
+    <div class="hs-pin">
+      <div class="container proj__head">
+        <div>
+          <p class="kicker">03 — Объекты</p>
+          <h2 class="h2">Сдано <span class="mark">в 2025–2026</span></h2>
+        </div>
+        <p class="proj__count"><span class="hs-current">01</span> / 06</p>
+      </div>
+      <div class="hs-track" data-cursor="Листайте">
+        <article class="proj"><div class="proj__img"><img src="img/o-living.jpg" alt="Гостиная с панорамным окном" width="1200" height="1500" loading="lazy"></div><div class="proj__meta"><h3>Гостиная у реки</h3><p>78 м² · капитальный · 12 недель</p></div></article>
+        <article class="proj"><div class="proj__img"><img src="img/o-kitchen.jpg" alt="Кухня с тёмными фасадами" width="1200" height="1500" loading="lazy"></div><div class="proj__meta"><h3>Чёрная кухня</h3><p>14 м² · под ключ · 5 недель</p></div></article>
+        <article class="proj"><div class="proj__img"><img src="img/o-sofa.jpg" alt="Гостиная с угловым диваном" width="1200" height="1500" loading="lazy"></div><div class="proj__meta"><h3>Двушка в новостройке</h3><p>58 м² · по дизайн-проекту · 14 недель</p></div></article>
+        <article class="proj"><div class="proj__img"><img src="img/o-bath.jpg" alt="Санузел с деревянной тумбой и каменной плиткой" width="1200" height="1500" loading="lazy"></div><div class="proj__meta"><h3>Ванная в камне</h3><p>7 м² · с перепланировкой · 4 недели</p></div></article>
+        <article class="proj"><div class="proj__img"><img src="img/o-kitchen2.jpg" alt="Серая кухня с мраморной столешницей" width="1200" height="1500" loading="lazy"></div><div class="proj__meta"><h3>Кухня-гостиная</h3><p>32 м² · капитальный · 8 недель</p></div></article>
+        <article class="proj"><div class="proj__img"><img src="img/o-dining.jpg" alt="Столовая с деревянным столом" width="1200" height="1500" loading="lazy"></div><div class="proj__meta"><h3>Столовая в сталинке</h3><p>96 м² · по дизайн-проекту · 18 недель</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STAGES ===== -->
+  <section class="stages section" id="stages">
+    <div class="container stages__grid">
+      <div class="stages__aside">
+        <p class="kicker">04 — Этапы</p>
+        <h2 class="h2" data-reveal="up">Платите <span class="mark">по этапам</span></h2>
+        <p class="head__note">После каждого этапа — фотоотчёт и акт. Не нравится — не подписываете, переделываем.</p>
+        <figure class="stages__img" data-reveal="img"><img src="img/w-plaster.jpg" alt="Руки мастера выравнивают штукатурку шпателем" width="900" height="1125" loading="lazy"></figure>
+      </div>
+      <ol class="steps" id="steps">
+        <li class="step"><span class="step__n">01</span><div><h3>Замер и смета</h3><p>Замерщик приезжает в удобное время, на следующий день присылаем смету по каждой позиции.</p><span class="step__pay">Бесплатно</span></div></li>
+        <li class="step"><span class="step__n">02</span><div><h3>Демонтаж и черновые работы</h3><p>Стены, стяжка, электрика и трубы. Скрытые работы снимаем на фото до того, как закроем.</p><span class="step__pay">30% сметы</span></div></li>
+        <li class="step"><span class="step__n">03</span><div><h3>Отделка</h3><p>Штукатурка, плитка, потолки, полы. Прораб присылает видео каждую пятницу.</p><span class="step__pay">40% сметы</span></div></li>
+        <li class="step"><span class="step__n">04</span><div><h3>Чистовые работы</h3><p>Двери, розетки, сантехника, плинтусы. Проверяем всё по чек-листу из 86 пунктов.</p><span class="step__pay">20% сметы</span></div></li>
+        <li class="step"><span class="step__n">05</span><div><h3>Уборка и сдача</h3><p>Клининг, приёмка с вами, ключи. Гарантия 3 года на всё, что сделали.</p><span class="step__pay">10% сметы</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== TOOLS STRIP ===== -->
+  <div class="strip" aria-hidden="true">
+    <img src="img/w-drill.jpg" alt="" width="900" height="1125" loading="lazy">
+    <img src="img/w-tile.jpg" alt="" width="900" height="1125" loading="lazy">
+    <img src="img/w-paint.jpg" alt="" width="900" height="1125" loading="lazy">
+    <img src="img/w-frame.jpg" alt="" width="900" height="1125" loading="lazy">
+  </div>
+
+  <!-- ===== REQUEST ===== -->
+  <section class="request section" id="request">
+    <div class="container request__grid">
+      <div>
+        <p class="kicker">05 — Замер</p>
+        <h2 class="h2" data-reveal="up">Приедем <span class="mark">бесплатно</span></h2>
+        <p class="request__lead">Замерщик с лазерным дальномером и образцами материалов. Около часа на объекте, смета на следующий день.</p>
+        <ul class="perks">
+          <li>Работаем в Перми и в 20 км от города</li>
+          <li>Договор с фиксированной ценой и сроками</li>
+          <li>Неустойка 0,5% в день за срыв сроков</li>
+        </ul>
+      </div>
+      <form class="rq" id="rq" data-lead-name="Вызов замерщика" novalidate>
+        <p class="rq__calc" id="rq-calc" hidden></p>
+        <label class="fld"><span>Имя</span><input name="name" type="text" autocomplete="name" required></label>
+        <label class="fld"><span>Телефон</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required></label>
+        <div class="fld"><span>Объект</span>
+          <div class="chips" id="obj">
+            <button type="button" class="chip is-on">Новостройка</button>
+            <button type="button" class="chip">Вторичка</button>
+            <button type="button" class="chip">Дом</button>
+          </div>
+        </div>
+        <label class="consent"><input type="checkbox" name="consent" value="1"><span class="consent__box" aria-hidden="true"></span><span>Даю <a href="consent.html" target="_blank">согласие на обработку персональных данных</a></span></label>
+        <button class="btn btn--ink btn--block" type="submit">Вызвать замерщика</button>
+        <p class="rq__err" role="alert" hidden></p>
+        <p class="rq__note">Данные хранятся на сервере в России и не передаются третьим лицам. Подробнее — в <a href="privacy.html">политике конфиденциальности</a>.</p>
+      </form>
+    </div>
+    <div class="done" id="done" hidden>
+      <div class="done__box" role="dialog" aria-modal="true" aria-labelledby="done-h">
+        <div class="done__mark" aria-hidden="true"></div>
+        <h3 id="done-h">Заявка принята</h3>
+        <p class="done__when"></p>
+        <p class="done__note">Это демо-сайт. На рабочем сайте заявка сохраняется на сервере в России, менеджер получает уведомление и перезванивает, чтобы договориться о замере.</p>
+        <button class="btn btn--ink" type="button" data-close>Хорошо</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTS ===== -->
+  <section class="contacts section" id="contacts">
+    <div class="container contacts__grid">
+      <div>
+        <p class="kicker">06 — Контакты</p>
+        <h2 class="h2" data-reveal="up">Офис <span class="mark">в Мотовилихе</span></h2>
+        <dl class="clist">
+          <div><dt>Пн–Пт</dt><dd>9:00–19:00</dd></div>
+          <div><dt>Сб</dt><dd>10:00–16:00, только замеры</dd></div>
+          <div><dt>Телефон</dt><dd><a href="tel:+73420000000">+7 342 000-00-00</a></dd></div>
+          <div><dt>Шоурум</dt><dd>Образцы плитки, ламината и дверей</dd></div>
+        </dl>
+        <a class="btn btn--line" href="https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%82%D0%BE%D0%B2%D0%B8%D0%BB%D0%B8%D1%85%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C%20%D0%9F%D0%B5%D1%80%D0%BC%D1%8C" target="_blank" rel="noopener">Открыть в Яндекс Картах</a>
+      </div>
+      <div class="map"><iframe title="Карта: Мотовилихинский район, Пермь" loading="lazy" src="https://yandex.ru/map-widget/v1/?ll=56.2930%2C58.0105&amp;z=13&amp;pt=56.2930%2C58.0105%2Cpm2ywm"></iframe></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p class="footer__big" aria-hidden="true">Отвес</p>
+    <div class="footer__row">
+      <span>© 2026 Отвес, ремонт квартир</span>
+      <a href="privacy.html">Политика конфиденциальности</a>
+      <a href="consent.html">Согласие на обработку ПД</a>
+      <button type="button" class="legal-btn" data-cookie-settings>Настройки cookie</button>
+      <a href="credits.html">Фото: Unsplash</a>
+      <span class="footer__demo">Демо-сайт студии «Лампа». Компания, объекты и цены вымышлены.</span>
+      <p class="legal-req">ООО «Отвес» · ИНН 0000000000 · ОГРН 0000000000000 · г. Пермь, ул. Примерная, 1. Цены на сайте носят справочный характер и не являются публичной офертой (ст. 437 ГК РФ).</p>
+    </div>
+  </div>
+</footer>
+
+<a class="mobile-cta btn btn--ink" href="#request">Вызвать замерщика</a>
+
+<script src="../_shared/vendor/gsap.min.js"></script>
+<script src="../_shared/vendor/ScrollTrigger.min.js"></script>
+<script src="../_shared/fx.js"></script>
+<script src="../_shared/kit/lead.js"></script>
+<script src="../_shared/kit/cookies.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

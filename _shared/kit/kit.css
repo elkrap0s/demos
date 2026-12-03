@@ -1,0 +1,37 @@
+/* Галочка согласия, баннер cookie, реквизиты. Цвета берутся из переменных сайта:
+   --ink, --muted, --line, --accent, --accent-ink, --bg (если нет — запасные значения). */
+
+/* поле-ловушка для ботов */
+.lead-hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; opacity: 0; }
+
+/* согласие на обработку ПД: отдельная галочка, по умолчанию не отмечена */
+.consent { position: relative; display: grid; grid-template-columns: 24px 1fr; gap: 12px; align-items: start; font-size: 14px; line-height: 1.45; color: inherit; cursor: pointer; text-align: left; }
+.consent > span:last-child { opacity: .85; }
+.consent input { position: absolute; opacity: 0; width: 24px; height: 24px; margin: 0; cursor: pointer; }
+.consent__box { width: 22px; height: 22px; margin-top: 1px; border: 1.5px solid currentColor; border-radius: 5px; display: grid; place-items: center; transition: background .2s, border-color .2s; color: inherit; opacity: .8; }
+.consent input:checked + .consent__box { opacity: 1; }
+.consent__box::after { content: ""; width: 10px; height: 5px; margin-top: -3px; border-left: 2px solid var(--accent-ink, #fff); border-bottom: 2px solid var(--accent-ink, #fff); transform: rotate(-45deg) scale(0); transition: transform .2s; }
+.consent input:checked + .consent__box { background: var(--accent, #333); border-color: var(--accent, #333); }
+.consent input:checked + .consent__box::after { transform: rotate(-45deg) scale(1); }
+.consent input:focus-visible + .consent__box { outline: 2px solid var(--accent, #333); outline-offset: 3px; }
+.consent a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.consent.is-bad { color: #d4442f; }
+.consent.is-bad .consent__box { border-color: #d4442f; color: #d4442f; }
+.consent + [type="submit"], .consent + .rf-foot, .consent + .btn { margin-top: 14px; }
+[type="submit"].is-sending { opacity: .7; cursor: progress; }
+
+/* баннер cookie */
+.cookie { position: fixed; z-index: 90; left: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); width: min(400px, calc(100vw - 32px)); padding: 18px 18px 16px; border-radius: 10px; background: var(--paper, var(--bg, #fff)); color: var(--ink, #222); border: 1px solid var(--line, rgba(0,0,0,.12)); box-shadow: 0 20px 50px -20px rgba(0,0,0,.45); font: 400 14px/1.5 var(--sans, system-ui, sans-serif); opacity: 0; transform: translateY(16px); transition: opacity .35s, transform .35s; }
+.cookie.is-on { opacity: 1; transform: none; }
+.cookie p { margin: 0 0 14px; }
+.cookie a { color: inherit; text-decoration: underline; }
+.cookie__btns { display: flex; gap: 8px; flex-wrap: wrap; }
+.cookie__btns button { min-height: 40px; padding: 0 16px; border-radius: 8px; font: 600 14px/1 var(--sans, system-ui, sans-serif); cursor: pointer; border: 1px solid var(--ink, #222); }
+.cookie__yes { background: var(--ink, #222); color: var(--paper, var(--bg, #fff)); }
+.cookie__no { background: transparent; color: var(--ink, #222); }
+@media (prefers-reduced-motion: reduce) { .cookie { transition: none; } }
+
+/* реквизиты и оговорка про оферту в подвале */
+.legal-req { flex-basis: 100%; margin: 0; font-size: 12px; line-height: 1.6; opacity: .75; }
+.legal-btn { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; text-decoration: none; }
+.legal-btn:hover { text-decoration: underline; }
